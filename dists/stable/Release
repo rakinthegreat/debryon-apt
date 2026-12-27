@@ -1,0 +1,23 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sun, 27 Dec 2026 17:23:16 +0000
+Label: Debryon
+Origin: Debryon
+Suite: stable
+MD5Sum:
+ e41d7ed22afdbc5d0d47020ec6eb6dd2              138 Release
+ ef7560523d01653730e15a2f822b32a1              878 main/binary-amd64/Packages
+ 7a60a1e837526cdda5899cf43aa0f9ae              599 main/binary-amd64/Packages.gz
+SHA1:
+ 9a3d704ca3addf5b247c1f729cc928c12e346bc0              138 Release
+ 93e8e85e4124c8207ebb155675d5306e77a174ab              878 main/binary-amd64/Packages
+ d71d3bd37731c97a919e43189794bf9f6aa69289              599 main/binary-amd64/Packages.gz
+SHA256:
+ 58726a33332b2e1a3b35d35c44b8ddfdf0f81b140316fa02af593102fea7aada              138 Release
+ 6c678f41e9b14e6b6f627cbe4d8c80a409eb4c1cd1f829af0bf287f1f085e480              878 main/binary-amd64/Packages
+ 07fb5bca7b0ae07ee4dc72799335712fb9c0f692dcb5dae9411aece0fd2c4f67              599 main/binary-amd64/Packages.gz
+SHA512:
+ 4f5875473935a884c669d0582b5099faed222e76acaa3f3107beef3173fbf6f292169b227ca4e08a62bea0f73c8614f60073997bd44682785f0fc82186909a6c              138 Release
+ c620a16e7f71b3758208d25704b276a4117e2a2595251c5e8df7f03fad95b2a50fe83a29e85f65f400013aa544348ddcfb86383f827a0c1bf68e0defd67adac3              878 main/binary-amd64/Packages
+ 5dc9137639e5928f17513e92dabcdb0516719d8978774b190b4288c1f18574767cb27a8d698eda4b1768de9f20a06dcd380c0bb556b74063eda125bae977e737              599 main/binary-amd64/Packages.gz

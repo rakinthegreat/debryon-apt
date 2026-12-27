@@ -1,0 +1,20 @@
+Package: debryon-shell
+Version: 0.1.21
+Architecture: amd64
+Maintainer: Debryon OS <https://github.com/hitch-os/hitch>
+Installed-Size: 1308
+Depends: libgtk-4-1, libgtk4-layer-shell0
+Recommends: labwc, swaybg, swaylock, swayidle, wlopm, mako-notifier, wl-clipboard, cliphist
+Filename: pool/main/debryon-shell_0.1.21_amd64.deb
+Size: 487748
+MD5sum: 24f389e8a10c2c272167e8b9a7fd7787
+SHA1: f2057a21c57cae5e4ef911a9b380434f6118a763
+SHA256: aa682cd3b9650ec6e956e81a0c5f898d5f4b0fdfaf3cd9e16d51c06c230b1058
+Section: x11
+Priority: optional
+Homepage: https://hitch-os.github.io
+Description: Lightweight ChromeOS-like Wayland desktop shell for Debryon OS
+ Built in Rust with GTK4 and gtk4-layer-shell. Includes the bottom dock with
+ Wayland window tracking, centered App Launcher, Quick Settings card, OSD pill,
+ Windows-style desktop icon grid, Clipboard History (Super+V), and Settings.
+

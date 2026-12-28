@@ -1,24 +1,4 @@
 Package: debryon-shell
-Version: 0.1.22
-Architecture: amd64
-Maintainer: Debryon OS <https://github.com/hitch-os/hitch>
-Installed-Size: 1364
-Depends: libgtk-4-1, libgtk4-layer-shell0
-Recommends: labwc, swaybg, swaylock, swayidle, wlopm, mako-notifier, wl-clipboard, cliphist
-Filename: pool/main/debryon-shell_0.1.22_amd64.deb
-Size: 506004
-MD5sum: 6d7ff9f424b7efad1e205d487a346ab5
-SHA1: 110687289a44f246e82314b5756172bfb1b16c38
-SHA256: 112d5686f5f36d707e2bce1999f1e6307145e7474ac419567db09e5a15df8172
-Section: x11
-Priority: optional
-Homepage: https://hitch-os.github.io
-Description: Lightweight ChromeOS-like Wayland desktop shell for Debryon OS
- Built in Rust with GTK4 and gtk4-layer-shell. Includes the bottom dock with
- Wayland window tracking, centered App Launcher, Quick Settings card, OSD pill,
- Windows-style desktop icon grid, Clipboard History (Super+V), and Settings.
-
-Package: debryon-shell
 Version: 0.1.23
 Architecture: amd64
 Maintainer: Debryon OS <https://github.com/hitch-os/hitch>
@@ -50,6 +30,26 @@ Size: 506220
 MD5sum: 9fb804cb25c2622f7c9dc1b2e4a6d5c8
 SHA1: bb61ac2aec2fb0c6630a419d09825efd604bc285
 SHA256: 63a16c8d9eb61b438c7cd16fea6f3d8a6f757217481c6589d639e9deef24f4b1
+Section: x11
+Priority: optional
+Homepage: https://hitch-os.github.io
+Description: Lightweight ChromeOS-like Wayland desktop shell for Debryon OS
+ Built in Rust with GTK4 and gtk4-layer-shell. Includes the bottom dock with
+ Wayland window tracking, centered App Launcher, Quick Settings card, OSD pill,
+ Windows-style desktop icon grid, Clipboard History (Super+V), and Settings.
+
+Package: debryon-shell
+Version: 0.1.25
+Architecture: amd64
+Maintainer: Debryon OS <https://github.com/hitch-os/hitch>
+Installed-Size: 1372
+Depends: libgtk-4-1, libgtk4-layer-shell0
+Recommends: labwc, swaybg, swaylock, swayidle, wlopm, mako-notifier, wl-clipboard, cliphist
+Filename: pool/main/debryon-shell_0.1.25_amd64.deb
+Size: 510036
+MD5sum: 12f0a2a7d5c45e288829f4c0073b4387
+SHA1: 78a6809be4acca4bfce7ceb8a2b29afa17847c6c
+SHA256: 105fe64f60aa67b5e8dd72d412c8be26ecfc448f29e4300c1034c56418567dbe
 Section: x11
 Priority: optional
 Homepage: https://hitch-os.github.io

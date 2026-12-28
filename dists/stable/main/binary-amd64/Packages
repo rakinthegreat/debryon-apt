@@ -46,10 +46,10 @@ Installed-Size: 1372
 Depends: libgtk-4-1, libgtk4-layer-shell0
 Recommends: labwc, swaybg, swaylock, swayidle, wlopm, mako-notifier, wl-clipboard, cliphist
 Filename: pool/main/debryon-shell_0.1.25_amd64.deb
-Size: 510036
-MD5sum: 12f0a2a7d5c45e288829f4c0073b4387
-SHA1: 78a6809be4acca4bfce7ceb8a2b29afa17847c6c
-SHA256: 105fe64f60aa67b5e8dd72d412c8be26ecfc448f29e4300c1034c56418567dbe
+Size: 509984
+MD5sum: dca4202fdb5ea5e1426adff0a4462245
+SHA1: 098ff7f42956b890fcc67633b53de0a4ae4f49d4
+SHA256: ef4ed3a488f0d2e853c3a4914a7b5984b870627c3bea94352dbdd72b6ac0ca36
 Section: x11
 Priority: optional
 Homepage: https://hitch-os.github.io
